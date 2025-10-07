@@ -1,0 +1,38 @@
+# Requirements File - Python Dependencies
+# This file lists all Python packages required to run the sales analysis application
+# Install all dependencies using: pip install -r requirements.txt
+
+# Core Data Analysis Libraries
+pandas      # Data manipulation and analysis library for structured data
+numpy       # Numerical computing library for mathematical operations
+matplotlib  # Plotting and visualization library for creating charts and graphs
+
+# Package Descriptions:
+# 
+# pandas:
+# - Primary library for data manipulation and analysis
+# - Provides DataFrame structure for handling sales data
+# - Enables data grouping, aggregation, and transformation
+# - Used for reading, processing, and analyzing sales datasets
+#
+# numpy:
+# - Fundamental package for scientific computing
+# - Provides support for large multi-dimensional arrays
+# - Used for random data generation and mathematical operations
+# - Foundation for pandas and matplotlib functionality
+#
+# matplotlib:
+# - Comprehensive plotting library for creating visualizations
+# - Used to generate sales trends, product performance, and regional distribution charts
+# - Supports various chart types: line plots, bar charts, pie charts
+# - Enables saving high-quality plots as PNG files
+
+# Installation Instructions:
+# 1. Ensure Python 3.7+ is installed
+# 2. Run: pip install -r requirements.txt
+# 3. All dependencies will be automatically installed
+
+# Version Compatibility:
+# - These packages are compatible with Python 3.7+
+# - No specific version constraints to allow flexibility
+# - Latest stable versions will be installed by default
